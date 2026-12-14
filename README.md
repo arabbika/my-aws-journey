@@ -6,6 +6,7 @@
 **Business Systems Analyst | Data Analytics | AI Solutions**  
 *Turning operational complexity into clear data, automated workflows, and practical AI tools.*
 
+[![AWS Certified Cloud Practitioner](https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://www.credly.com/badges/8b2bbc45-d3d0-4c5c-beed-dc52d994fac9)
 [![AWS Certified AI Practitioner](https://img.shields.io/badge/AWS-Certified%20AI%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://www.credly.com/badges/04e4b5a6-37fc-450c-86fa-c010f89fd9b4)
 [![Open to Work](https://img.shields.io/badge/💼-Open%20to%20Data%20%26%20BA%20Roles-2EA44F?style=for-the-badge)]()
 [![Location](https://img.shields.io/badge/📍-Durban%2C%20South%20Africa%20%7C%20Remote-0078D4?style=for-the-badge)]()
@@ -59,7 +60,7 @@ I'm a **Business Systems Analyst and Data Specialist** with a proven record of t
 `Generative AI` `LLM APIs (xAI Grok, Bedrock/Claude)` `Prompt Engineering` `Tesseract OCR` `Twilio API` `Flask`
 
 **Cloud & Systems (supporting)**  
-`AWS S3` `DynamoDB` `Lambda` `Cognito` `SNS` `SAP Bank Analyzer` `Core Banking Configuration`
+`AWS S3` `DynamoDB` `Lambda` `Cognito` `SNS` `Cloudflare Workers` `Cloudflare D1` `SAP Bank Analyzer` `Core Banking Configuration`
 
 
 ---
@@ -92,6 +93,31 @@ Live production AI tutoring platform serving CAPS/IEB students in low-bandwidth 
 - 📱 200+ students on free trial
 
 **Impact:** Digital inclusion for students with limited data access.
+
+---
+
+### 🏢 Arabbika Software Studio — Mobile-First Apps for Everyday Work
+**Stack:** `Mobile-first PWAs` `Cloudflare Workers` `Cloudflare D1` `Paystack` `WhatsApp sharing` `AI APIs`
+
+🌐 **[www.arabbika.co.za](https://www.arabbika.co.za)**
+
+An independent South African software studio I founded and run, building premium mobile apps that work on any phone, stay light on data and keep working offline where it matters. Six products share one platform and design system: five live and one in beta.
+
+| Product | What it does |
+|---------|--------------|
+| [**Arabbika Style**](https://style.arabbika.co.za/) | AI hairstyle preview on a client's own photo, with a client book, bookings and WhatsApp reminders for stylists and barbers (English, isiZulu, isiXhosa, Kiswahili) |
+| [**Arabbika Paid**](https://paid.arabbika.co.za/) | Paste a WhatsApp chat and send an invoice with a payment link |
+| [**Arabbika Trader**](https://trader.arabbika.co.za/) | Price stock, track sales, see who still owes you and know your real profit, even offline |
+| [**KargoPulse**](https://freight.arabbika.co.za/) *(beta)* | Proof of delivery on the driver's phone, even offline, and same-day invoicing for freight |
+| [**HustleBox Studio**](https://hustlebox.arabbika.co.za/) | For people who sell from their phone: make the ad, take orders on one link, hold stock for buyers and see who has paid |
+| [**Vitverse**](https://vitverse.arabbika.co.za/) | Wellbeing companion with breathing, planning, reflection and a guided Confidant |
+
+**What I built and decided:**
+- One shared platform and design system across all products, installable from the browser
+- Serverless back ends on Cloudflare Workers with D1 databases, plus subscription and Paystack card-payment checkout
+- Local by default: rand pricing, WhatsApp-native sharing and African-language support
+- Abuse limits and rate limiting built into the apps
+- Source code, deployment setup and handover documentation prepared so each product can be partnered, licensed or acquired
 
 ---
 
@@ -141,6 +167,15 @@ Serverless architecture proposal to transform manual operational workflows — d
 
 <table>
   <tr>
+    <td align="center" width="200">
+      <a href="https://www.credly.com/badges/8b2bbc45-d3d0-4c5c-beed-dc52d994fac9" target="_blank">
+        <img src="./Certifications/AWS%20Certified%20Cloud%20Practitioner%20Badge.png" width="140" alt="AWS Certified Cloud Practitioner" />
+      </a>
+      <br /><br />
+      <b>AWS Certified Cloud Practitioner</b>
+      <br />
+      <sub>Issued: 2026</sub>
+    </td>
     <td align="center" width="200">
       <a href="https://www.credly.com/badges/04e4b5a6-37fc-450c-86fa-c010f89fd9b4" target="_blank">
         <img src="./Certifications/AWS%20Certified%20AI%20Practitioner%20Badge.png" width="140" alt="AWS Certified AI Practitioner" />
@@ -237,3 +272,4 @@ Hands-on labs completed as part of my **AWS re/Start Cloud Practitioner track** 
 │   ├── Project_2_Global_3D_Ecommerce_Architecture/
 │   └── HiRiseAboveBot/
 └── 📄 README.md           # Portfolio overview
+```
